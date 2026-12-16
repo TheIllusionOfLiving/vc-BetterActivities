@@ -49,7 +49,7 @@ Optionally displays all activities as a list.
 Displays your current activities directly in the Discord account popout.
 
 <p align="center">
-  <img src="./screenshots/account-popout.png" alt="Activity cards in the Discord account popout" width="450">
+  <img src="./screenshots/account-popout.png" alt="Activity cards in the Discord account popout" width="220">
 </p>
 
 ## Installation
