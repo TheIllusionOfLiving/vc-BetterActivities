@@ -41,7 +41,7 @@ Shows all activities in the profile via a carousel.
 Optionally displays all activities as a list.
 
 <p align="center">
-  <img src="https://github.com/Vendicated/Vencord/assets/24937357/277f425f-65e7-4e25-ad1d-c04f74e4aa51" alt="Activities displayed as a list" width="600">
+  <img src="https://github.com/Vendicated/Vencord/assets/24937357/277f425f-65e7-4e25-ad98-ff61b4370f08" alt="Activities displayed as a list" width="600">
 </p>
 
 ### Account Popout
@@ -49,7 +49,7 @@ Optionally displays all activities as a list.
 Displays your current activities directly in the Discord account popout.
 
 <p align="center">
-  <img src="./screenshots/account-popout.png" alt="Activity cards in the Discord account popout" width="600">
+  <img src="./screenshots/account-popout.png" alt="Activity cards in the Discord account popout" width="450">
 </p>
 
 ## Installation
