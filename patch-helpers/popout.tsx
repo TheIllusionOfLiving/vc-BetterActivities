@@ -1,3 +1,4 @@
+
 /*
  * Vencord, a Discord client mod
  * Copyright (c) 2025 Vendicated and contributors
@@ -41,9 +42,7 @@ export function showAllActivitiesComponent({ activity, user, ...props }: Readonl
         }
     }, [activities]);
 
-    // we use these for other activities, it would be better to somehow get the corresponding activity props
     const generalProps = useMemo(() => Object.keys(props).reduce((acc, key) => {
-        // exclude activity specific props to prevent copying them to all activities (e.g. buttons)
         if (key !== "renderActions" && key !== "application") acc[key] = props[key];
         return acc;
     }, {}), [props]);
@@ -52,6 +51,7 @@ export function showAllActivitiesComponent({ activity, user, ...props }: Readonl
 
     if (settings.store.allActivitiesStyle === "carousel") {
         if (!currentActivity) return null;
+
         return (
             <ErrorBoundary noop>
                 <div style={{ display: "flex", flexDirection: "column" }}>
@@ -66,12 +66,12 @@ export function showAllActivitiesComponent({ activity, user, ...props }: Readonl
                         <ActivityView
                             activity={currentActivity}
                             user={user}
-                            // fetch optional application
                             application={getActivityApplication(currentActivity!)}
                             currentUser={currentUser}
                             {...generalProps}
                         />
                     )}
+
                     {activities.length > 1 && currentActivity && (
                         <CarouselControls
                             activities={activities}
@@ -82,36 +82,38 @@ export function showAllActivitiesComponent({ activity, user, ...props }: Readonl
                 </div>
             </ErrorBoundary>
         );
-    } else {
-        return (
-            <ErrorBoundary noop>
-                <div
-                    style={{
-                        display: "flex",
-                        flexDirection: "column",
-                        gap: "5px",
-                    }}
-                >
-                    {activities.map((activity, index) =>
-                        index === 0 ? (
-                            <ActivityView
-                                key={index}
-                                activity={activity}
-                                user={user}
-                                currentUser={currentUser}
-                                {...props}
-                            />) : (
-                            <ActivityView
-                                key={index}
-                                activity={activity}
-                                user={user}
-                                application={getActivityApplication(activity)}
-                                currentUser={currentUser}
-                                {...generalProps}
-                            />
-                        ))}
-                </div>
-            </ErrorBoundary>
-        );
     }
+
+    return (
+        <ErrorBoundary noop>
+            <div
+                style={{
+                    display: "flex",
+                    flexDirection: "column",
+                    gap: "5px",
+                }}
+            >
+                {activities.map((activity, index) =>
+                    index === 0 ? (
+                        <ActivityView
+                            key={index}
+                            activity={activity}
+                            user={user}
+                            currentUser={currentUser}
+                            {...props}
+                        />
+                    ) : (
+                        <ActivityView
+                            key={index}
+                            activity={activity}
+                            user={user}
+                            application={getActivityApplication(activity)}
+                            currentUser={currentUser}
+                            {...generalProps}
+                        />
+                    )
+                )}
+            </div>
+        </ErrorBoundary>
+    );
 }

@@ -1,3 +1,4 @@
+
 .vc-bactivities-row {
     display: flex;
     flex-wrap: nowrap;
@@ -8,13 +9,22 @@
 }
 
 .vc-bactivities-icon {
-    height: var(--icon-size);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     width: var(--icon-size);
+    height: var(--icon-size);
+    flex: 0 0 var(--icon-size);
+    overflow: hidden;
+    border-radius: 50%;
 }
 
 .vc-bactivities-icon img {
-    width: var(--icon-size);
-    height: var(--icon-size);
+    display: block;
+    width: var(--icon-size) !important;
+    height: var(--icon-size) !important;
+    max-width: var(--icon-size);
+    max-height: var(--icon-size);
     object-fit: cover;
     border-radius: 50%;
 }
@@ -93,4 +103,44 @@
 
 .vc-bactivities-controls-tooltip {
     --background-floating: var(--background-secondary-alt);
+}
+
+.vc-bactivities-account-panel {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.vc-bactivities-account-panel * {
+    min-width: 0;
+}
+
+.vc-bactivities-account-panel .content_Bu4Al8 {
+    min-width: 0;
+}
+
+.vc-bactivities-account-panel .details_Bu4Al8 {
+    flex: 1 1 0;
+    min-width: 0;
+    overflow: hidden;
+}
+
+.vc-bactivities-account-panel .details_Bu4Al8 .overflow__WDjet {
+    display: block;
+    min-width: 0;
+    max-width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.vc-bactivities-account-panel .details_Bu4Al8 .overflow__WDjet {
+    width: 180px;
+    max-width: 180px;
+    min-width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
 }
