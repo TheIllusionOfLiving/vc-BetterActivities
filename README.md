@@ -2,50 +2,55 @@
 
 An unofficial continuation and rework of the original [Vencord BetterActivities](https://github.com/D3SOX/vc-betterActivities) plugin.
 
-The original repository has been archived by its maintainer, so this project provides an independent version with additional fixes and improvements.
+Since the original repository has been archived, this project provides an independently maintained version with additional fixes and improvements.
 
 ## Features
 
 - Shows activity icons in the member list.
-- Displays activities directly in the Discord account popout.
-- Displays all activities in user profiles via a carousel.
+- Displays activity cards directly in the Discord account popout.
+- Shows all activities in user profiles using a carousel.
 - Supports displaying activities as a list.
 
 ## Improvements
 
-Compared to the original plugin, this version includes:
-
 - Added activity cards to the Discord account popout.
-- Reworked activity card rendering.
+- Reworked activity card rendering and mounting.
 - Fixed activity cards disappearing after restarting Discord.
-- Improved compatibility with the current Vencord implementation.
-- More reliable mounting of activity cards.
+- Improved integration with the current Vencord implementation.
 
 ## Screenshots
-
-### Account Popout
-
-Displays your current activities directly in the Discord account popout.
-
-![Activity cards in the Discord account popout](./screenshots/account-popout.png)
 
 ### Member List
 
 Shows activity icons next to the status line in the member list.
 
-![Shows activity icons next to the status line in the member list](https://github.com/Vendicated/Vencord/assets/24937357/4c034963-4448-483a-ba1d-c04f74e4aa51)
+<p align="center">
+  <img src="https://github.com/Vendicated/Vencord/assets/24937357/4c034963-4448-483a-ba1d-c04f74e4aa51" alt="Activity icons in the member list" width="600">
+</p>
 
 ### Profile Carousel
 
 Shows all activities in the profile via a carousel.
 
-![Shows all activities in the profile via a carousel](https://github.com/Vendicated/Vencord/assets/24937357/11a2f15e-59b0-4072-847a-33444d964674)
+<p align="center">
+  <img src="https://github.com/Vendicated/Vencord/assets/24937357/11a2f15e-59b0-4072-847a-33444d964674" alt="Activities displayed in a profile carousel" width="600">
+</p>
 
 ### List View
 
 Optionally displays all activities as a list.
 
-![Activities displayed as a list](https://github.com/Vendicated/Vencord/assets/24937357/277f425f-65e7-4e25-ad98-ff61b4370f08)
+<p align="center">
+  <img src="https://github.com/Vendicated/Vencord/assets/24937357/277f425f-65e7-4e25-ad1d-c04f74e4aa51" alt="Activities displayed as a list" width="600">
+</p>
+
+### Account Popout
+
+Displays your current activities directly in the Discord account popout.
+
+<p align="center">
+  <img src="./screenshots/account-popout.png" alt="Activity cards in the Discord account popout" width="600">
+</p>
 
 ## Installation
 
