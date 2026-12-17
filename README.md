@@ -41,7 +41,7 @@ Displays all activities in the user profile using a carousel.
 Optionally displays all activities in a compact list.
 
 <p align="center">
-  <img src="https://github.com/Vendicated/Vencord/assets/24937357/277f425f-65e7-4e25-ad1d-c04f74e4aa51" alt="Activities displayed as a list" width="600">
+  <img src="https://github.com/Vendicated/Vencord/assets/24937357/277f425f-65e7-4e25-ad98-ff61b4370f08" alt="Activities displayed as a list" width="600">
 </p>
 
 ### Account Popout
