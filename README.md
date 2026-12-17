@@ -2,15 +2,17 @@
 
 A fork of the original [Vencord BetterActivities](https://github.com/D3SOX/vc-betterActivities) plugin, featuring additional improvements, fixes, and ongoing maintenance.
 
-This fork builds upon the original work by D3SOX and other contributors, with a focus on improving activity cards and compatibility with the current Vencord implementation.
+This fork builds upon the original work by D3SOX and other contributors, extending its functionality and improving compatibility with the current Vencord implementation.
 
 ## Features
-- Shows activity icons in the member list.
-- Displays activity cards directly in the Discord account popout.
-- Shows all activities in user profiles using a carousel.
-- Supports displaying activities as a list.
+
+- Displays activity icons in the member list.
+- Shows activity cards directly in the Discord account popout.
+- Displays all user activities in a profile carousel.
+- Supports an alternative list view for activities.
 
 ## Improvements
+
 - Added activity cards to the Discord account popout.
 - Reworked activity card rendering and mounting.
 - Fixed activity cards disappearing after restarting Discord.
@@ -20,7 +22,7 @@ This fork builds upon the original work by D3SOX and other contributors, with a 
 
 ### Member List
 
-Shows activity icons next to the status line in the member list.
+Displays activity icons next to the status line in the member list.
 
 <p align="center">
   <img src="https://github.com/Vendicated/Vencord/assets/24937357/4c034963-4448-483a-ba1d-c04f74e4aa51" alt="Activity icons in the member list" width="600">
@@ -28,7 +30,7 @@ Shows activity icons next to the status line in the member list.
 
 ### Profile Carousel
 
-Shows all activities in the profile via a carousel.
+Displays all activities in the user profile using a carousel.
 
 <p align="center">
   <img src="https://github.com/Vendicated/Vencord/assets/24937357/11a2f15e-59b0-4072-847a-33444d964674" alt="Activities displayed in a profile carousel" width="600">
@@ -36,7 +38,7 @@ Shows all activities in the profile via a carousel.
 
 ### List View
 
-Optionally displays all activities as a list.
+Optionally displays all activities in a compact list.
 
 <p align="center">
   <img src="https://github.com/Vendicated/Vencord/assets/24937357/277f425f-65e7-4e25-ad1d-c04f74e4aa51" alt="Activities displayed as a list" width="600">
