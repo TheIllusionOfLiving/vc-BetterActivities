@@ -1,18 +1,16 @@
 # BetterActivities
 
-An unofficial continuation and rework of the original [Vencord BetterActivities](https://github.com/D3SOX/vc-betterActivities) plugin.
+A fork of the original [Vencord BetterActivities](https://github.com/D3SOX/vc-betterActivities) plugin, featuring additional improvements, fixes, and ongoing maintenance.
 
-Since the original repository has been archived, this project provides an independently maintained version with additional fixes and improvements.
+This fork builds upon the original work by D3SOX and other contributors, with a focus on improving activity cards and compatibility with the current Vencord implementation.
 
 ## Features
-
 - Shows activity icons in the member list.
 - Displays activity cards directly in the Discord account popout.
 - Shows all activities in user profiles using a carousel.
 - Supports displaying activities as a list.
 
 ## Improvements
-
 - Added activity cards to the Discord account popout.
 - Reworked activity card rendering and mounting.
 - Fixed activity cards disappearing after restarting Discord.
@@ -41,7 +39,7 @@ Shows all activities in the profile via a carousel.
 Optionally displays all activities as a list.
 
 <p align="center">
-  <img src="https://github.com/Vendicated/Vencord/assets/24937357/277f425f-65e7-4e25-ad98-ff61b4370f08" alt="Activities displayed as a list" width="600">
+  <img src="https://github.com/Vendicated/Vencord/assets/24937357/277f425f-65e7-4e25-ad1d-c04f74e4aa51" alt="Activities displayed as a list" width="600">
 </p>
 
 ### Account Popout
@@ -63,6 +61,6 @@ This is a Vencord userplugin.
 
 Originally created by [D3SOX](https://github.com/D3SOX) and other contributors.
 
-This project is an independent continuation based on their original work. All original authors retain credit for their contributions.
+This fork builds upon their original work. All original authors retain credit for their contributions.
 
 Not affiliated with or endorsed by the Vencord development team.
